@@ -1,0 +1,222 @@
+(footprint "IND-SMD_L2.5-W2.0_MEKK2520TR47M"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.5 -1.396 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7f512b84-c934-4c1f-a76a-4a0a7640a8cc")
+		(effects
+			(font
+				(size 0.686 0.6285)
+				(thickness 0.1525)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "IND-SMD_L2.5-W2.0_MEKK2520TR47M"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eea796c4-f601-4b87-a5ea-77e7be324fe9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4d37463-8d0d-4832-a093-87402c9f0ec8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98b4c96b-0544-46e2-b34e-b92475314400")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "2abe51e9a8b84a6bb02e6dd59914459a|0819f05c4eef4c71ace90d822a990e87"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "61fc98a1-0a36-40b5-b5f3-377a571d3059")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "2.5 2"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "6baab6ff-ab28-4cf9-a6ff-840b135738c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.143 -1.193)
+		(end 1.143 -1.193)
+		(stroke
+			(width 0.152)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f67747f7-91b9-4524-8ed0-9f3b89593832")
+	)
+	(fp_line
+		(start -1.143 1.193)
+		(end 1.143 1.193)
+		(stroke
+			(width 0.152)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "afb4a481-f2fa-4c84-81cf-890366a61763")
+	)
+	(fp_rect
+		(start -1.75 -1.305433)
+		(end 1.75 1.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c7472cc6-c7e4-4b56-8b09-24a029a05b34")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "85fcaa90-7b24-4770-8834-1036a86bb4b2")
+	)
+	(fp_line
+		(start -1.25 1)
+		(end -1.25 -1)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "dfec1c14-d714-4e92-88ba-cebb384c2773")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "29490129-579f-4681-836a-a6d00b5ec2ed")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end -1.25 1)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "88f59eeb-1902-4b17-b4a7-841ebba4351f")
+	)
+	(fp_poly
+		(pts
+			(xy 1.305433 -1.022961) (xy 1.272961 -1.055433) (xy 1.227039 -1.055433) (xy 1.194567 -1.022961) (xy 1.194567 -0.977039)
+			(xy 1.227039 -0.944567) (xy 1.272961 -0.944567) (xy 1.305433 -0.977039)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "9903a3e8-5acc-45a4-b242-800c7a045011")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 -1) (xy -0.6 -1) (xy -0.6 1) (xy -1.25 1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "3b7765f4-98c2-4229-aaea-f29299c1c307")
+	)
+	(fp_poly
+		(pts
+			(xy 0.6 -1) (xy 1.25 -1) (xy 1.25 1) (xy 0.6 1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "17fc2f0d-f727-476c-bd2a-ba5fb58ae250")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ab32f12e-3f2e-4731-88cf-77c2c5a79c06")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1 0)
+		(size 1 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "59172bb5-3323-44bf-9805-09d532bd80ed")
+	)
+	(pad "2" smd rect
+		(at -1 0)
+		(size 1 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "56dada7a-0c0e-49ce-a897-179ee0e82aa0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/EASYEDA_MODELS/IND-SMD_L2.5-W2.0-VLS252012CX-150M.step"
+		(offset
+			(xyz 0 0 0.88)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

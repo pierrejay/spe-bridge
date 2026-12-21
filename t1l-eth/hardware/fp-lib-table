@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "spe-t1l-eth-adapter") (type "KiCad") (uri "${KIPRJMOD}/spe-t1l-eth-adapter.pretty") (options "") (descr "Empreintes du projet, exportées depuis le PCB (import EasyEDA)"))
+)

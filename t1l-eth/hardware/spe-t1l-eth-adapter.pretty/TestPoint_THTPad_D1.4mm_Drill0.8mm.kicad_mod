@@ -1,0 +1,60 @@
+(footprint "TestPoint_THTPad_D1.4mm_Drill0.8mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "ae0de4cb-8cf9-4ca9-b42c-67da67c2fcdf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "TestPoint_THTPad_D1.4mm_Drill0.8mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4c9c0d5c-4bb5-452c-bee5-ca5525c3295b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a252268-a819-454b-9072-d904e85ec5d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f027c583-e115-4b11-8378-5bdf85328bc2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "4bb24289-9ebb-473f-9239-b184285e3590")
+	)
+	(embedded_fonts no)
+)

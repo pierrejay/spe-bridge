@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rk3506-spe-gw") (type "KiCad") (uri "${KIPRJMOD}/rk3506-spe-gw.pretty") (options "") (descr "Empreintes du projet, exportées depuis le PCB (import EasyEDA)"))
+)

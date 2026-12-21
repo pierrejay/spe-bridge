@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ch32-duo-spe") (type "KiCad") (uri "${KIPRJMOD}/ch32-duo-spe.kicad_sym") (options "") (descr "Symboles du projet (import EasyEDA nettoyé)"))
+)

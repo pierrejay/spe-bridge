@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ch32-duo-spe") (type "KiCad") (uri "${KIPRJMOD}/ch32-duo-spe.pretty") (options "") (descr "Empreintes du projet, exportées depuis le PCB (import EasyEDA)"))
+)
